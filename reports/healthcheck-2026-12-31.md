@@ -1,19 +1,19 @@
 # Healthcheck — 2026-12-31
 
-**זמן ריצה:** 2026-12-31T14:10:06.123Z  
+**זמן ריצה:** 2026-12-31T20:39:43.695Z  
 **בסיס בדיקה (app):** https://beep-ai.vercel.app  
 **תוצאה כוללת:** 🟢 תקין — ✅ 9 · ⚠️ 0 · ❌ 0
 
 | סטטוס | פיד | קבוצה | זמן | פירוט |
 |---|---|---|---|---|
-| ✅ 🔑 | Crypto BTC (price + volume) | Crypto | 162ms | BTC=$50,890 · vol=$31.25B (coingecko) |
-| ✅ | Crypto Fear & Greed (alternative.me) | Sentiment | 231ms | index=19 (Extreme Fear) |
-| ✅ | https://beep-ai.vercel.app/api/health | App | 778ms | 3/3 feeds healthy |
-| ✅ | https://beep-ai.vercel.app/api/market?symbol=AAPL | Stocks | 490ms | AAPL=$339.62 (live) |
-| ✅ | https://beep-ai.vercel.app/api/tv-screener?period=1d | Stocks | 320ms | 31 gainers |
-| ✅ | https://beep-ai.vercel.app/api/crypto-gainers | Crypto | 4505ms | 249 coins |
-| ✅ | https://beep-ai.vercel.app/api/finviz-model | Stocks | 830ms | 12 stocks across 2 patterns |
-| ✅ | https://beep-ai.vercel.app/api/fng-stocks | Sentiment | 246ms | index=47 |
-| ✅ | https://beep-ai.vercel.app/api/tgm-leads | TGM | 482ms | 29 leads stored |
+| ✅ 🔑 | Crypto BTC (price + volume) | Crypto | 98ms | BTC=$49,255 · vol=$33.21B (coingecko) |
+| ✅ | Crypto Fear & Greed (alternative.me) | Sentiment | 58ms | index=19 (Extreme Fear) |
+| ✅ | https://beep-ai.vercel.app/api/health | App | 723ms | 3/3 feeds healthy |
+| ✅ | https://beep-ai.vercel.app/api/market?symbol=AAPL | Stocks | 145ms | AAPL=$337.23 (live) |
+| ✅ | https://beep-ai.vercel.app/api/tv-screener?period=1d | Stocks | 284ms | 31 gainers |
+| ✅ | https://beep-ai.vercel.app/api/crypto-gainers | Crypto | 1974ms | 249 coins |
+| ✅ | https://beep-ai.vercel.app/api/finviz-model | Stocks | 515ms | 3 stocks across 1 patterns |
+| ✅ | https://beep-ai.vercel.app/api/fng-stocks | Sentiment | 193ms | index=41 |
+| ✅ | https://beep-ai.vercel.app/api/tgm-leads | TGM | 393ms | 29 leads stored |
 
 > 🔑 = פיד קריטי · ⚠️ = אזהרה לא־קריטית · נוצר ע"י `scripts/healthcheck.mjs`
